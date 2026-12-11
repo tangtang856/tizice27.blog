@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="测评栏目配图：标准化节点基准测试仪表盘">
+  <rect width="1200" height="675" rx="18" fill="#f5f3ff"/>
+  <rect x="64" y="64" width="1072" height="547" rx="16" fill="#ffffff" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="600" y="135" fill="#4c1d95" font-size="32" font-family="sans-serif" font-weight="700" text-anchor="middle">节点实测档案 · 三网晚高峰基准观察</text>
+  <polyline points="150,470 300,420 450,350 600,390 750,270 900,250 1040,220" fill="none" stroke="#7c3aed" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="150,510 300,490 450,460 600,470 750,430 900,410 1040,390" fill="none" stroke="#0ea5e9" stroke-width="5" stroke-dasharray="10 8"/>
+  <circle cx="750" cy="270" r="9" fill="#7c3aed"/>
+  <circle cx="1040" cy="220" r="9" fill="#7c3aed"/>
+  <text x="150" y="560" fill="#5b21b6" font-size="20" font-family="sans-serif">测试样本：电信 / 联通 / 移动 · 20:00-23:00 连续采样</text>
+</svg>

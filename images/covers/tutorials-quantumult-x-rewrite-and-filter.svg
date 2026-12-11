@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Quantumult X（圈 X）分流 Filter 与订阅转换基础设置指南">
+  <defs>
+    <linearGradient id="bg-164" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffbeb" />
+      <stop offset="100%" stop-color="#fef3c7" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg-164)" />
+  <circle cx="1140" cy="60" r="122" fill="#fde68a" opacity="0.45" />
+  <circle cx="90" cy="620" r="115" fill="#fde68a" opacity="0.35" />
+  <rect x="72" y="96" width="210" height="40" rx="20" fill="#78350f" />
+  <text x="177" y="122" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">使用教程 · #165</text>
+  <rect x="298" y="96" width="200" height="40" rx="20" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" />
+  <text x="398" y="122" text-anchor="middle" fill="#d97706" font-size="15" font-weight="700">iOS 客户端</text>
+  <text x="72" y="250" fill="#1f2937" font-size="38" font-weight="800">Quantumult X（圈 X）分流 Fil</text>
+  <text x="72" y="304" fill="#1f2937" font-size="38" font-weight="800">ter 与订阅转换基础设置指南</text>
+  <text x="72" y="430" fill="#6b7280" font-size="19" font-weight="600">2027 首选机场梯子推荐百科 · 约 6 分钟阅读</text>
+  <rect x="72" y="470" width="160" height="40" rx="20" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" />
+  <text x="152" y="495" text-anchor="middle" fill="#78350f" font-size="15" font-weight="700">客户端配置</text>
+  <rect x="248" y="470" width="160" height="40" rx="20" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" />
+  <text x="328" y="495" text-anchor="middle" fill="#78350f" font-size="15" font-weight="700">分流规则</text>
+  <text x="72" y="592" fill="#78350f" font-size="17" font-weight="700">tizice27.blog · 更新于 2027-12-11</text>
+  
+      <rect x="740" y="96" width="380" height="460" rx="22" fill="#ffffff" stroke="#fde68a" stroke-width="2" />
+      <text x="772" y="146" fill="#78350f" font-size="17" font-weight="800">使用教程 · 操作路径</text>
+      <rect x="772" y="176" width="316" height="68" rx="12" fill="#fffbeb" stroke="#fde68a" />
+      <text x="794" y="216" fill="#78350f" font-size="16" font-weight="700">1. 环境与订阅核对</text>
+      <rect x="772" y="264" width="316" height="68" rx="12" fill="#fef3c7" stroke="#fde68a" />
+      <text x="794" y="304" fill="#78350f" font-size="16" font-weight="700">2. 导入并启用 Rule</text>
+      <rect x="772" y="352" width="316" height="68" rx="12" fill="#fffbeb" stroke="#fde68a" />
+      <text x="794" y="392" fill="#78350f" font-size="16" font-weight="700">3. 配置防泄露 DNS</text>
+      <rect x="772" y="440" width="316" height="68" rx="12" fill="#78350f" />
+      <text x="794" y="480" fill="#ffffff" font-size="16" font-weight="700">4. 连通性与日志验证</text>
+    
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="梯子云 LadderCloud vs 浪网 WaveNet：25 元与 30 元大流量方案对比">
+  <defs>
+    <linearGradient id="bg-134" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff1f2" />
+      <stop offset="100%" stop-color="#ffe4e6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg-134)" />
+  <circle cx="1140" cy="60" r="155" fill="#fecdd3" opacity="0.45" />
+  <circle cx="90" cy="620" r="104" fill="#fecdd3" opacity="0.35" />
+  <rect x="72" y="96" width="210" height="40" rx="20" fill="#881337" />
+  <text x="177" y="122" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">测评栏目 · #135</text>
+  <rect x="298" y="96" width="200" height="40" rx="20" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5" />
+  <text x="398" y="122" text-anchor="middle" fill="#e11d48" font-size="15" font-weight="700">对比测评</text>
+  <text x="72" y="250" fill="#1f2937" font-size="38" font-weight="800">梯子云 LadderCloud vs 浪网 W</text>
+  <text x="72" y="304" fill="#1f2937" font-size="38" font-weight="800">aveNet：25 元与 30 元大流量</text>
+  <text x="72" y="358" fill="#1f2937" font-size="38" font-weight="800">方案对比</text>
+  <text x="72" y="430" fill="#6b7280" font-size="19" font-weight="600">2027 首选机场梯子推荐百科 · 约 5 分钟阅读</text>
+  <rect x="72" y="470" width="160" height="40" rx="20" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5" />
+  <text x="152" y="495" text-anchor="middle" fill="#881337" font-size="15" font-weight="700">对比测评</text>
+  <rect x="248" y="470" width="160" height="40" rx="20" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5" />
+  <text x="328" y="495" text-anchor="middle" fill="#881337" font-size="15" font-weight="700">实测报告</text>
+  <rect x="424" y="470" width="160" height="40" rx="20" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5" />
+  <text x="504" y="495" text-anchor="middle" fill="#881337" font-size="15" font-weight="700">首选机场梯子推荐</text>
+  <text x="72" y="592" fill="#881337" font-size="17" font-weight="700">tizice27.blog · 更新于 2027-12-11</text>
+  
+      <rect x="740" y="96" width="380" height="460" rx="22" fill="#ffffff" stroke="#fecdd3" stroke-width="2" />
+      <text x="772" y="146" fill="#881337" font-size="17" font-weight="800">测评栏目 · 操作路径</text>
+      <rect x="772" y="176" width="316" height="68" rx="12" fill="#fff1f2" stroke="#fecdd3" />
+      <text x="794" y="216" fill="#881337" font-size="16" font-weight="700">1. 明确核心需求</text>
+      <rect x="772" y="264" width="316" height="68" rx="12" fill="#ffe4e6" stroke="#fecdd3" />
+      <text x="794" y="304" fill="#881337" font-size="16" font-weight="700">2. 核对协议与线路</text>
+      <rect x="772" y="352" width="316" height="68" rx="12" fill="#fff1f2" stroke="#fecdd3" />
+      <text x="794" y="392" fill="#881337" font-size="16" font-weight="700">3. 晚高峰实测对比</text>
+      <rect x="772" y="440" width="316" height="68" rx="12" fill="#881337" />
+      <text x="794" y="480" fill="#ffffff" font-size="16" font-weight="700">4. 选定长期方案</text>
+    
+</svg>

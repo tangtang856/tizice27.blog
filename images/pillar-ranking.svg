@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="排行栏目配图：多维度可用性权重排行示意图">
+  <rect width="1200" height="675" rx="18" fill="#fefce8"/>
+  <rect x="64" y="64" width="1072" height="547" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+  <text x="600" y="135" fill="#854d0e" font-size="32" font-family="sans-serif" font-weight="700" text-anchor="middle">周期性可用性排行与评分权重</text>
+  <rect x="140" y="200" width="680" height="56" rx="10" fill="#1d4ed8"/>
+  <text x="170" y="236" fill="#ffffff" font-size="20" font-family="sans-serif" font-weight="700">晚高峰稳定性与丢包率 (35%)</text>
+  <rect x="140" y="285" width="540" height="56" rx="10" fill="#0284c7"/>
+  <text x="170" y="321" fill="#ffffff" font-size="20" font-family="sans-serif" font-weight="700">吞吐速度与延迟响应 (25%)</text>
+  <rect x="140" y="370" width="440" height="56" rx="10" fill="#0d9488"/>
+  <text x="170" y="406" fill="#ffffff" font-size="20" font-family="sans-serif" font-weight="700">线路冗余与节点覆盖 (20%)</text>
+  <rect x="140" y="455" width="360" height="56" rx="10" fill="#d97706"/>
+  <text x="170" y="491" fill="#ffffff" font-size="20" font-family="sans-serif" font-weight="700">文档透明与售后时效 (20%)</text>
+</svg>

@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>使用教程 — 80 篇客户端配置、软路由部署与排障指南 - 第 6 页 | tizice27.blog</title>
+  <meta name="description" content="面向 Windows、macOS、iOS、Android 与 OpenWrt 软路由的 80 篇实操教程，覆盖各大客户端分流配置、15 大品牌接入指南与高频连接故障排查。（第 6 页，共 7 页归档）" />
+  <meta name="keywords" content="使用教程,品牌接入指南,故障排查,首选机场梯子推荐,tizice27.blog,第6页" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://tizice27.blog/tutorials/page-6.html" />
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="tizice27.blog" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="使用教程 — 80 篇客户端配置、软路由部署与排障指南 - 第 6 页 | tizice27.blog" />
+  <meta property="og:description" content="面向 Windows、macOS、iOS、Android 与 OpenWrt 软路由的 80 篇实操教程，覆盖各大客户端分流配置、15 大品牌接入指南与高频连接故障排查。（第 6 页，共 7 页归档）" />
+  <meta property="og:url" content="https://tizice27.blog/tutorials/page-6.html" />
+  <meta property="og:image" content="https://tizice27.blog/images/pillar-tutorials.svg" />
+  <meta property="og:image:alt" content="使用教程配图：展示客户端订阅导入与分流规则配置步骤" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="使用教程 — 80 篇客户端配置、软路由部署与排障指南 - 第 6 页 | tizice27.blog" />
+  <meta name="twitter:description" content="面向 Windows、macOS、iOS、Android 与 OpenWrt 软路由的 80 篇实操教程，覆盖各大客户端分流配置、15 大品牌接入指南与高频连接故障排查。（第 6 页，共 7 页归档）" />
+  <meta name="twitter:image" content="https://tizice27.blog/images/pillar-tutorials.svg" />
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizice27.blog/index.html"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://tizice27.blog/tutorials/index.html"},{"@type":"ListItem","position":3,"name":"第 6 页","item":"https://tizice27.blog/tutorials/page-6.html"}]}
+  </script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"使用教程 — 80 篇客户端配置、软路由部署与排障指南 - 第 6 页 | tizice27.blog","description":"面向 Windows、macOS、iOS、Android 与 OpenWrt 软路由的 80 篇实操教程，覆盖各大客户端分流配置、15 大品牌接入指南与高频连接故障排查。（第 6 页，共 7 页归档）","url":"https://tizice27.blog/tutorials/page-6.html","inLanguage":"zh-CN","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"隐形人 客户端订阅导入与规则配置指南（#10 · Shadowsocks · Trojan · Hysteria2）","url":"https://tizice27.blog/tutorials/brand-setup-invisible.html"},{"@type":"ListItem","position":2,"name":"飞V 客户端订阅导入与规则配置指南（#11 · Trojan · V2Ray）","url":"https://tizice27.blog/tutorials/brand-setup-flyv.html"},{"@type":"ListItem","position":3,"name":"梯子云 LadderCloud 客户端订阅导入与规则配置指南（#12 · Shadowsocks · Trojan · V2Ray）","url":"https://tizice27.blog/tutorials/brand-setup-laddercloud.html"},{"@type":"ListItem","position":4,"name":"浪网 WaveNet 客户端订阅导入与规则配置指南（#13 · VLESS · Trojan）","url":"https://tizice27.blog/tutorials/brand-setup-wavenet.html"},{"@type":"ListItem","position":5,"name":"灵动云 客户端订阅导入与规则配置指南（#14 · Trojan · Shadowsocks）","url":"https://tizice27.blog/tutorials/brand-setup-lingdong.html"},{"@type":"ListItem","position":6,"name":"全球云 客户端订阅导入与规则配置指南（#15 · VLESS · Trojan）","url":"https://tizice27.blog/tutorials/brand-setup-globalcloud.html"},{"@type":"ListItem","position":7,"name":"订阅链接导入、定时更新与常见连接故障排查指南","url":"https://tizice27.blog/tutorials/subscription-update-and-troubleshooting.html"},{"@type":"ListItem","position":8,"name":"订阅更新报错 403 / SSL 证书错误 / YAML 解析失败排查步骤","url":"https://tizice27.blog/tutorials/fix-subscription-403-or-ssl-error.html"},{"@type":"ListItem","position":9,"name":"全部节点显示 Timeout（超时）？核查系统时间同步与端口冲突教程","url":"https://tizice27.blog/tutorials/fix-all-nodes-timeout-clock-sync.html"},{"@type":"ListItem","position":10,"name":"节点延迟测试正常但浏览器打不开网页：系统代理与扩展冲突排查","url":"https://tizice27.blog/tutorials/fix-browser-unable-to-open-with-ping.html"},{"@type":"ListItem","position":11,"name":"校园网或企业网阻断 UDP 导致 Hysteria2/QUIC 无流量？快速切换至 TCP/VLESS","url":"https://tizice27.blog/tutorials/fix-udp-blocked-switch-to-tcp.html"},{"@type":"ListItem","position":12,"name":"开启 TUN 模式后整个电脑断网？虚拟网卡驱动、路由表与防火墙修复","url":"https://tizice27.blog/tutorials/fix-tun-mode-no-internet-win-mac.html"}]}}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至主要内容</a>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>tizice27.blog · 2027 首选机场梯子推荐百科全书（180 篇文章 + 80 篇教程 · 15 大品牌）</span>
+      <div class="top-strip-links">
+        <a href="../recommend/all-brands-directory.html">15 大品牌大全</a>
+        <a href="../ranking/quarterly-stability-watchlist.html">2027 排行顺位</a>
+        <a href="../all-articles.html">全站目录</a>
+        <a href="../search.html">站内搜索</a>
+        <a href="../contact.html">勘误联系</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="返回 梯子2027 首页">
+        <img src="../images/favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>梯子2027<span class="brand-sub">首选机场梯子推荐知识库</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html">知识库</a>
+        <a href="../recommend/index.html">推荐</a>
+        <a href="../ranking/index.html">排行</a>
+        <a href="../vpn-recommend.html">VPN推荐</a>
+        <a href="../reviews/index.html">测评</a>
+        <a href="../tutorials/index.html" aria-current="page">教程</a>
+        <a href="../blog/index.html">博客</a>
+        <a href="../about.html">关于</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-contact" id="header-contact">
+          <button type="button" class="header-contact-btn" id="header-contact-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="header-contact-panel">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            <span>联络我们</span>
+            <svg class="header-contact-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="header-contact-panel" id="header-contact-panel" role="dialog" aria-label="官方联络与合作通道" hidden>
+            <div class="contact-panel-head">
+              <div>
+                <div class="contact-panel-title">官方直连与商务合作</div>
+                <div class="contact-panel-sub">品牌入库核验 · 数据勘误 · 选型咨询 · 广告投放</div>
+              </div>
+              <span class="contact-status-pill">人工响应</span>
+            </div>
+            <p class="contact-panel-desc">欢迎随时联系 tizice27.blog 编辑部，我们提供节点测评合作、价格勘误与专业选型对接服务：</p>
+            <div class="contact-channel-list">
+              <div class="contact-channel-card">
+                <div class="contact-channel-meta">
+                  <span class="contact-channel-badge contact-badge-tlg">Telegram（Tlg 即时通讯）</span>
+                  <strong>@xintangtang</strong>
+                  <span>推荐用于快速商务对接、测评入驻与日常沟通</span>
+                </div>
+                <div class="contact-channel-actions">
+                  <a class="contact-action-btn contact-btn-tlg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-.9-.6-1.7-1.5-1.3L2.8 10.2c-1 .4-.9 1.8.1 2.1l4.4 1.4 1.7 5.2c.2.7 1.1.9 1.6.4l2.5-2.4 4.6 3.4c.7.5 1.8.1 2-.8l2.2-14.9zM9.2 13.7l8.2-5.2c.2-.1.4.2.2.3l-6.7 6.1-.3 2.8-1.4-4z"/></svg>
+                    <span>联系 Tlg</span>
+                  </a>
+                  <button type="button" class="contact-copy-btn" data-copy-text="@xintangtang" aria-label="复制 Telegram 用户名">复制账号</button>
+                </div>
+              </div>
+              <div class="contact-channel-card">
+                <div class="contact-channel-meta">
+                  <span class="contact-channel-badge contact-badge-gmail">Gmail 官方电子邮箱</span>
+                  <strong>xintangtang888@gmail.com</strong>
+                  <span>适用于正式商务函件、套餐勘误与资料送审</span>
+                </div>
+                <div class="contact-channel-actions">
+                  <a class="contact-action-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com?subject=%E3%80%90tizice27.blog%E3%80%91%E5%92%A8%E8%AF%A2%E4%B8%8E%E5%95%86%E5%8A%A1%E5%AF%B9%E6%8E%A5">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                    <span>发送 Gmail</span>
+                  </a>
+                  <button type="button" class="contact-copy-btn" data-copy-text="xintangtang888@gmail.com" aria-label="复制 Gmail 邮箱地址">复制邮箱</button>
+                </div>
+              </div>
+            </div>
+            <div class="contact-panel-footer">
+              <span>官方唯一认可渠道 · 谨防仿冒</span>
+              <a href="../contact.html">查看联络规范 &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="header-search" action="../search.html" method="get" role="search">
+          <label for="header-search-input" class="sr-only">搜索知识库与教程</label>
+          <input id="header-search-input" type="search" name="q" placeholder="搜索品牌、协议、教程..." autocomplete="off" />
+          <button type="submit">搜索</button>
+        </form>
+
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" id="mobile-nav-toggle">菜单</button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-nav-drawer" hidden>
+      <nav aria-label="移动端主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html">知识库</a>
+        <a href="../recommend/index.html">推荐</a>
+        <a href="../ranking/index.html">排行</a>
+        <a href="../vpn-recommend.html">VPN推荐</a>
+        <a href="../reviews/index.html">测评</a>
+        <a href="../tutorials/index.html" aria-current="page">教程</a>
+        <a href="../blog/index.html">博客</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <div class="mobile-contact-box">
+        <div class="mobile-contact-label">官方联络我们（人工响应）</div>
+        <div class="mobile-contact-btns">
+          <a class="contact-action-btn contact-btn-tlg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">Tlg：@xintangtang</a>
+          <a class="contact-action-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com?subject=%E3%80%90tizice27.blog%E3%80%91%E5%92%A8%E8%AF%A2%E4%B8%8E%E5%95%86%E5%8A%A1%E5%AF%B9%E6%8E%A5">Gmail：发送邮件</a>
+        </div>
+      </div>
+      <form class="hero-search-form" action="../search.html" method="get" role="search">
+        <label for="mobile-search-input" class="sr-only">站内搜索</label>
+        <input id="mobile-search-input" type="search" name="q" placeholder="输入品牌或关键词搜索..." />
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </header>
+  <main id="main-content" class="site-main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+      <a href="../index.html">首页</a>
+      <span aria-hidden="true">/</span> <a href="index.html">使用教程</a>
+      <span aria-hidden="true">/</span> <span aria-current="page">第 6 页</span>
+    </nav>
+      <section class="page-banner" aria-labelledby="section-title">
+        <span class="badge">使用教程栏目 · 共 80 篇</span>
+        <h1 id="section-title">使用教程：80 篇客户端配置、软路由部署与排障指南（第 6 页）</h1>
+        <p>即使选对了节点方案，错误的分流或 DNS 设置仍会导致访问缓慢或流量异常消耗。本栏目提供 80 篇可照单执行的分步骤配置与排障手册。</p>
+        <div class="banner-meta">
+          <span>更新机制：随主流客户端版本更新同步校准界面路径与规则语法</span>
+          <span>当前页分类：品牌接入指南 · 故障排查</span>
+          <span>页码：第 6 / 7 页</span>
+        </div>
+        <div class="banner-actions">
+          <a href="client-rule-routing-basics.html" class="btn btn-primary">从第 1 篇开始连续阅读 &rarr;</a>
+          <a href="../all-articles.html" class="btn btn-outline">全站 260 篇总目录</a>
+          <a href="../recommend/all-brands-directory.html" class="btn btn-outline">15 大品牌参数对比</a>
+        </div>
+      </section>
+      <div class="layout-with-sidebar">
+        <div>
+          
+          <div class="grid-2">
+            <article class="card">
+          <a href="../tutorials/brand-setup-invisible.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-brand-setup-invisible.svg" alt="隐形人 客户端订阅导入与规则配置指南（#10 · Shadowsocks · Trojan · Hysteria2） 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>品牌接入指南</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/brand-setup-invisible.html">隐形人 客户端订阅导入与规则配置指南（#10 · Shadowsocks · Trojan · Hysteria2）</a></h3>
+            <p class="card-excerpt">面向 #10 隐形人（¥24 /月起 / 144 GB/月）用户的完整接入指南：包含官网套餐核对（优惠码 yxr888）、订阅导入、Shadowsocks · Trojan · Hysteria2 协议适配与分流设置。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 8 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/brand-setup-flyv.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-brand-setup-flyv.svg" alt="飞V 客户端订阅导入与规则配置指南（#11 · Trojan · V2Ray） 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>品牌接入指南</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/brand-setup-flyv.html">飞V 客户端订阅导入与规则配置指南（#11 · Trojan · V2Ray）</a></h3>
+            <p class="card-excerpt">面向 #11 飞V（¥4.9 /月起（另有不限时包） / 100 GB/月）用户的完整接入指南：包含官网套餐核对、订阅导入、Trojan · V2Ray 协议适配与分流设置。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 8 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/brand-setup-laddercloud.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-brand-setup-laddercloud.svg" alt="梯子云 LadderCloud 客户端订阅导入与规则配置指南（#12 · Shadowsocks · Trojan · V2Ray） 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>品牌接入指南</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/brand-setup-laddercloud.html">梯子云 LadderCloud 客户端订阅导入与规则配置指南（#12 · Shadowsocks · Trojan · V2Ray）</a></h3>
+            <p class="card-excerpt">面向 #12 梯子云 LadderCloud（¥25 /月起 / 125 GB/月）用户的完整接入指南：包含官网套餐核对、订阅导入、Shadowsocks · Trojan · V2Ray 协议适配与分流设置。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 8 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/brand-setup-wavenet.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-brand-setup-wavenet.svg" alt="浪网 WaveNet 客户端订阅导入与规则配置指南（#13 · VLESS · Trojan） 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>品牌接入指南</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/brand-setup-wavenet.html">浪网 WaveNet 客户端订阅导入与规则配置指南（#13 · VLESS · Trojan）</a></h3>
+            <p class="card-excerpt">面向 #13 浪网 WaveNet（¥30 /月起 / 150 GB/月）用户的完整接入指南：包含官网套餐核对、订阅导入、VLESS · Trojan 协议适配与分流设置。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 8 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/brand-setup-lingdong.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-brand-setup-lingdong.svg" alt="灵动云 客户端订阅导入与规则配置指南（#14 · Trojan · Shadowsocks） 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>品牌接入指南</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/brand-setup-lingdong.html">灵动云 客户端订阅导入与规则配置指南（#14 · Trojan · Shadowsocks）</a></h3>
+            <p class="card-excerpt">面向 #14 灵动云（¥20 /月起 / 100 GB/月）用户的完整接入指南：包含官网套餐核对、订阅导入、Trojan · Shadowsocks 协议适配与分流设置。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 8 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/brand-setup-globalcloud.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-brand-setup-globalcloud.svg" alt="全球云 客户端订阅导入与规则配置指南（#15 · VLESS · Trojan） 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>品牌接入指南</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/brand-setup-globalcloud.html">全球云 客户端订阅导入与规则配置指南（#15 · VLESS · Trojan）</a></h3>
+            <p class="card-excerpt">面向 #15 全球云（¥20 /月起 / 120 GB/月）用户的完整接入指南：包含官网套餐核对（优惠码 tt88）、订阅导入、VLESS · Trojan 协议适配与分流设置。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 8 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/subscription-update-and-troubleshooting.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-subscription-update-and-troubleshooting.svg" alt="订阅链接导入、定时更新与常见连接故障排查指南 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>故障排查</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/subscription-update-and-troubleshooting.html">订阅链接导入、定时更新与常见连接故障排查指南</a></h3>
+            <p class="card-excerpt">梳理订阅拉取失败、节点全部超时、系统时间偏差与端口冲突等高频故障的定位顺序与解决方法。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 4 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/fix-subscription-403-or-ssl-error.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-fix-subscription-403-or-ssl-error.svg" alt="订阅更新报错 403 / SSL 证书错误 / YAML 解析失败排查步骤 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>故障排查</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/fix-subscription-403-or-ssl-error.html">订阅更新报错 403 / SSL 证书错误 / YAML 解析失败排查步骤</a></h3>
+            <p class="card-excerpt">区分订阅地址过期、本地 DNS 劫持与代理环路导致的订阅拉取失败并给出快速修复动作。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 5 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/fix-all-nodes-timeout-clock-sync.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-fix-all-nodes-timeout-clock-sync.svg" alt="全部节点显示 Timeout（超时）？核查系统时间同步与端口冲突教程 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>故障排查</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/fix-all-nodes-timeout-clock-sync.html">全部节点显示 Timeout（超时）？核查系统时间同步与端口冲突教程</a></h3>
+            <p class="card-excerpt">说明超过 90 秒的系统时钟偏差如何导致 TLS/AEAD 鉴权全部失败，以及 Windows/macOS 对时命令。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 6 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/fix-browser-unable-to-open-with-ping.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-fix-browser-unable-to-open-with-ping.svg" alt="节点延迟测试正常但浏览器打不开网页：系统代理与扩展冲突排查 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>故障排查</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/fix-browser-unable-to-open-with-ping.html">节点延迟测试正常但浏览器打不开网页：系统代理与扩展冲突排查</a></h3>
+            <p class="card-excerpt">排查 SwitchyOmega 等浏览器插件抢占接管、残留系统代理端口或杀毒软件拦截本地回环端口。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 4 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/fix-udp-blocked-switch-to-tcp.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-fix-udp-blocked-switch-to-tcp.svg" alt="校园网或企业网阻断 UDP 导致 Hysteria2/QUIC 无流量？快速切换至 TCP/VLESS 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>故障排查</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/fix-udp-blocked-switch-to-tcp.html">校园网或企业网阻断 UDP 导致 Hysteria2/QUIC 无流量？快速切换至 TCP/VLESS</a></h3>
+            <p class="card-excerpt">解释运营商/内网对 UDP 限速现象，指导切回标准 TCP/TLS 节点保障基本连通。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 5 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/fix-tun-mode-no-internet-win-mac.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-fix-tun-mode-no-internet-win-mac.svg" alt="开启 TUN 模式后整个电脑断网？虚拟网卡驱动、路由表与防火墙修复 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>故障排查</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/fix-tun-mode-no-internet-win-mac.html">开启 TUN 模式后整个电脑断网？虚拟网卡驱动、路由表与防火墙修复</a></h3>
+            <p class="card-excerpt">处理 Windows Wintun 冲突、多 VPN 软件同时安装引发的默认网关劫持问题。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 6 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+          </div>
+          <nav class="pagination" aria-label="分页导航">
+          <a href="page-5.html" rel="prev">上一页</a>
+          <a href="index.html">1</a><a href="page-2.html">2</a><a href="page-3.html">3</a><a href="page-4.html">4</a><a href="page-5.html">5</a><span class="is-current" aria-current="page">第 6 页</span><a href="page-7.html">7</a>
+          <a href="page-7.html" rel="next">下一页</a>
+        </nav>
+        </div>
+        <aside class="sidebar" aria-label="页内目录与标签索引">
+        
+        <section class="sidebar-box" aria-labelledby="section-dir-heading">
+          <h2 id="section-dir-heading">百科栏目导航</h2>
+          <ul class="sidebar-list">
+            <li><a href="../wiki/index.html"><span>知识库</span><span class="badge">55 篇</span></a></li>
+            <li><a href="../recommend/index.html"><span>推荐栏目</span><span class="badge">30 篇</span></a></li>
+            <li><a href="../ranking/index.html"><span>排行栏目</span><span class="badge">25 篇</span></a></li>
+            <li><a href="../reviews/index.html"><span>测评栏目</span><span class="badge">40 篇</span></a></li>
+            <li><a href="../tutorials/index.html" aria-current="page"><span>使用教程</span><span class="badge">80 篇</span></a></li>
+            <li><a href="../blog/index.html"><span>博客文章</span><span class="badge">30 篇</span></a></li>
+          </ul>
+        </section>
+        <section class="sidebar-box" aria-labelledby="top-brands-side">
+          <h2 id="top-brands-side">热门品牌直达（#1–#6）</h2>
+          <ul class="sidebar-list">
+            <li><a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#1 微风网络 Breezenet</span><span class="badge badge-success">¥8 /月起</span></a></li>
+            <li><a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#2 暮光网络</span><span class="badge badge-success">¥20 /月起</span></a></li>
+            <li><a href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#3 飞猫云</span><span class="badge badge-success">¥7 /月起（年付折算）</span></a></li>
+            <li><a href="https://a01vipaff.dalaoyunaff.com/#/?code=4hCcAB8H" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#4 大佬云</span><span class="badge badge-success">¥18 /月起</span></a></li>
+            <li><a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#5 无忧</span><span class="badge badge-success">¥19 /月起</span></a></li>
+            <li><a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#6 灵猫</span><span class="badge badge-success">¥25 /月起</span></a></li>
+          </ul>
+          <p class="mt-1 mb-0 text-sm"><a href="../recommend/all-brands-directory.html">查看全部 15 大品牌 &rarr;</a></p>
+        </section>
+        <section class="sidebar-box" aria-labelledby="popular-tags-heading">
+          <h2 id="popular-tags-heading">主题标签索引</h2>
+          <div class="tag-list">
+            <a href="../tags/client-setup.html" class="tag-pill">#客户端配置 (59)</a>
+            <a href="../tags/primary-recommend.html" class="tag-pill">#首选机场梯子推荐 (55)</a>
+            <a href="../tags/routing-rules.html" class="tag-pill">#分流规则 (36)</a>
+            <a href="../tags/review-report.html" class="tag-pill">#实测报告 (30)</a>
+            <a href="../tags/tutorials.html" class="tag-pill">#使用教程 (29)</a>
+            <a href="../tags/stability.html" class="tag-pill">#稳定性 (27)</a>
+            <a href="../tags/dns-leak.html" class="tag-pill">#DNS泄露 (21)</a>
+            <a href="../tags/troubleshooting.html" class="tag-pill">#故障排查 (19)</a>
+            <a href="../tags/budget-planning.html" class="tag-pill">#预算规划 (19)</a>
+            <a href="../tags/routing.html" class="tag-pill">#线路架构 (18)</a>
+            <a href="../tags/iepl-line.html" class="tag-pill">#IEPL专线 (18)</a>
+            <a href="../tags/vless.html" class="tag-pill">#VLESS (18)</a>
+            <a href="../tags/protocol.html" class="tag-pill">#传输协议 (17)</a>
+            <a href="../tags/openwrt-router.html" class="tag-pill">#软路由 (17)</a>
+          </div>
+          <p class="mt-1 mb-0 text-sm"><a href="../tags/index.html">查看全部标签归档 &rarr;</a></p>
+        </section>
+        <section class="sidebar-box" aria-labelledby="editorial-note-heading">
+          <h2 id="editorial-note-heading">核验与勘误机制</h2>
+          <p class="mb-0 text-sm text-muted">全站所有条目与价格均注明最近核验时间，若发现套餐波动或参数偏差，可通过<a href="../contact.html">联系页面</a>反馈修订。</p>
+        </section>
+      </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>tizice27.blog · 知识库与百科全书</h2>
+          <p>本站围绕「首选机场梯子推荐」主题持续整理 15 大合作入库品牌（#1–#15）、180 篇技术百科/选型/排行/测评/专栏文章与 80 篇客户端及软路由实操教程。</p>
+          <p>所有涉及时效性的数据均标注核验周期与来源说明，便于读者交叉核对与持续追踪。</p>
+        </div>
+        <div>
+          <h3>核心栏目</h3>
+          <ul class="footer-links">
+            <li><a href="../wiki/index.html">知识库 (55)</a></li>
+            <li><a href="../recommend/index.html">推荐栏目 (30)</a></li>
+            <li><a href="../ranking/index.html">排行栏目 (25)</a></li>
+            <li><a href="../reviews/index.html">测评栏目 (40)</a></li>
+            <li><a href="../tutorials/index.html">使用教程 (80)</a></li>
+            <li><a href="../blog/index.html">博客文章 (30)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>检索与归档</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">网站首页</a></li>
+            <li><a href="../recommend/all-brands-directory.html">15 大品牌大全</a></li>
+            <li><a href="../all-articles.html">全站 260 篇目录</a></li>
+            <li><a href="../tags/index.html">全站标签</a></li>
+            <li><a href="../search.html">站内搜索</a></li>
+            <li><a href="../sitemap.xml">XML 站点地图</a></li>
+            <li><a href="../robots.txt">Robots 规则</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>站点说明</h3>
+          <ul class="footer-links">
+            <li><a href="../about.html">关于本站</a></li>
+            <li><a href="../contact.html">联系我们</a></li>
+            <li><a href="../privacy.html">隐私说明</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2027 tizice27.blog · tizice27 编审组</span>
+        <span>Swiss-Editorial 纯静态知识库框架 · 共收录 180 篇文章 + 80 篇教程</span>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="../js/main.js"></script>
+</body>
+</html>

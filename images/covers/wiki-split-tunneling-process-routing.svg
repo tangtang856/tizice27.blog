@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="按进程名（PROCESS-NAME）分流原理：桌面端精细化控制开发与下载软件">
+  <defs>
+    <linearGradient id="bg-43" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5" />
+      <stop offset="100%" stop-color="#d1fae5" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg-43)" />
+  <circle cx="1140" cy="60" r="140" fill="#a7f3d0" opacity="0.45" />
+  <circle cx="90" cy="620" r="112" fill="#a7f3d0" opacity="0.35" />
+  <rect x="72" y="96" width="210" height="40" rx="20" fill="#064e3b" />
+  <text x="177" y="122" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">知识库 · #044</text>
+  <rect x="298" y="96" width="200" height="40" rx="20" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5" />
+  <text x="398" y="122" text-anchor="middle" fill="#059669" font-size="15" font-weight="700">安全与解析</text>
+  <text x="72" y="250" fill="#064e3b" font-size="38" font-weight="800">按进程名（PROCESS-NAME）分流</text>
+  <text x="72" y="304" fill="#064e3b" font-size="38" font-weight="800">原理：桌面端精细化控制开发与</text>
+  <text x="72" y="358" fill="#064e3b" font-size="38" font-weight="800">下载软件</text>
+  <text x="72" y="430" fill="#374151" font-size="19" font-weight="600">2027 首选机场梯子推荐百科 · 约 5 分钟阅读</text>
+  <rect x="72" y="470" width="160" height="40" rx="20" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5" />
+  <text x="152" y="495" text-anchor="middle" fill="#064e3b" font-size="15" font-weight="700">分流规则</text>
+  <rect x="248" y="470" width="160" height="40" rx="20" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5" />
+  <text x="328" y="495" text-anchor="middle" fill="#064e3b" font-size="15" font-weight="700">办公开发</text>
+  <text x="72" y="592" fill="#064e3b" font-size="17" font-weight="700">tizice27.blog · 更新于 2027-12-11</text>
+  
+      <rect x="740" y="96" width="380" height="460" rx="22" fill="#ffffff" stroke="#a7f3d0" stroke-width="2" />
+      <text x="772" y="148" fill="#064e3b" font-size="17" font-weight="800">核心指标对比矩阵 #44</text>
+      <text x="772" y="198" fill="#374151" font-size="13" font-weight="600">延迟稳定性</text>
+      <rect x="772" y="210" width="310" height="16" rx="8" fill="#d1fae5" />
+      <rect x="772" y="210" width="230" height="16" rx="8" fill="#064e3b" />
+      <text x="772" y="266" fill="#374151" font-size="13" font-weight="600">晚高峰吞吐</text>
+      <rect x="772" y="278" width="310" height="16" rx="8" fill="#d1fae5" />
+      <rect x="772" y="278" width="150" height="16" rx="8" fill="#059669" />
+      <text x="772" y="334" fill="#374151" font-size="13" font-weight="600">协议兼容性</text>
+      <rect x="772" y="346" width="310" height="16" rx="8" fill="#d1fae5" />
+      <rect x="772" y="346" width="240" height="16" rx="8" fill="#064e3b" />
+      <text x="772" y="402" fill="#374151" font-size="13" font-weight="600">分流与解锁</text>
+      <rect x="772" y="414" width="310" height="16" rx="8" fill="#d1fae5" />
+      <rect x="772" y="414" width="140" height="16" rx="8" fill="#059669" />
+      <rect x="772" y="466" width="310" height="54" rx="12" fill="#ecfdf5" />
+      <text x="792" y="499" fill="#064e3b" font-size="14" font-weight="700">更新日期：2027-12-11 · tizice27.blog</text>
+    
+</svg>

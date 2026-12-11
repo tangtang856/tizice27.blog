@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="传输协议架构对比图：VLESS、Trojan、Shadowsocks 与 Hysteria2">
+  <rect width="1200" height="675" rx="18" fill="#0f172a"/>
+  <text x="600" y="95" fill="#f8fafc" font-size="30" font-family="sans-serif" font-weight="700" text-anchor="middle">主流代理传输协议技术特征对比图</text>
+  <rect x="90" y="150" width="235" height="420" rx="14" fill="#1e293b" stroke="#38bdf8"/>
+  <text x="207" y="210" fill="#38bdf8" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">VLESS + Reality</text>
+  <text x="207" y="270" fill="#e2e8f0" font-size="17" font-family="sans-serif" text-anchor="middle">传输：TCP / TLS 伪装</text>
+  <text x="207" y="315" fill="#94a3b8" font-size="16" font-family="sans-serif" text-anchor="middle">零冗余加密开销</text>
+  <text x="207" y="355" fill="#94a3b8" font-size="16" font-family="sans-serif" text-anchor="middle">抗特征识别能力强</text>
+  <rect x="355" y="150" width="235" height="420" rx="14" fill="#1e293b" stroke="#22c55e"/>
+  <text x="472" y="210" fill="#4ade80" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">Trojan</text>
+  <text x="472" y="270" fill="#e2e8f0" font-size="17" font-family="sans-serif" text-anchor="middle">传输：标准 HTTPS/TLS</text>
+  <text x="472" y="315" fill="#94a3b8" font-size="16" font-family="sans-serif" text-anchor="middle">客户端兼容性极广</text>
+  <text x="472" y="355" fill="#94a3b8" font-size="16" font-family="sans-serif" text-anchor="middle">依赖合法证书链</text>
+  <rect x="620" y="150" width="235" height="420" rx="14" fill="#1e293b" stroke="#f59e0b"/>
+  <text x="737" y="210" fill="#fbbf24" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">Shadowsocks AEAD</text>
+  <text x="737" y="270" fill="#e2e8f0" font-size="17" font-family="sans-serif" text-anchor="middle">传输：轻量流加密</text>
+  <text x="737" y="315" fill="#94a3b8" font-size="16" font-family="sans-serif" text-anchor="middle">适合专线隧道内部</text>
+  <text x="737" y="355" fill="#94a3b8" font-size="16" font-family="sans-serif" text-anchor="middle">嵌入式硬件开销低</text>
+  <rect x="885" y="150" width="235" height="420" rx="14" fill="#1e293b" stroke="#a855f7"/>
+  <text x="1002" y="210" fill="#c084fc" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">Hysteria2</text>
+  <text x="1002" y="270" fill="#e2e8f0" font-size="17" font-family="sans-serif" text-anchor="middle">传输：UDP / QUIC</text>
+  <text x="1002" y="315" fill="#94a3b8" font-size="16" font-family="sans-serif" text-anchor="middle">高丢包网络吞吐强</text>
+  <text x="1002" y="355" fill="#94a3b8" font-size="16" font-family="sans-serif" text-anchor="middle">需注意运营商 UDP QoS</text>
+</svg>

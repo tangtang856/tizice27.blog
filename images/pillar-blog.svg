@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="博客文章栏目配图：技术观察与更新日志">
+  <rect width="1200" height="675" rx="18" fill="#f8fafc"/>
+  <rect x="64" y="64" width="1072" height="547" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="135" fill="#0f172a" font-size="32" font-family="sans-serif" font-weight="700" text-anchor="middle">编辑专栏：协议演进与知识库校对日志</text>
+  <rect x="130" y="200" width="940" height="90" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="170" y="255" fill="#1e293b" font-size="22" font-family="sans-serif" font-weight="600">技术专题 · QUIC / Reality 与高丢包环境传输优化观察</text>
+  <rect x="130" y="320" width="940" height="90" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="170" y="375" fill="#1e293b" font-size="22" font-family="sans-serif" font-weight="600">文档规范 · 结构化知识条目如何标注来源与失效时间</text>
+  <rect x="130" y="440" width="940" height="90" rx="12" fill="#0f2942"/>
+  <text x="170" y="495" fill="#e2e8f0" font-size="22" font-family="sans-serif" font-weight="600">月度修订 · 全站条目校对记录与链接有效性核查</text>
+</svg>

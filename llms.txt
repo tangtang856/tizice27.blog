@@ -1,0 +1,22 @@
+# tizice27.blog
+
+> tizice27.blog 是一个定位为「知识库与百科全书」的纯静态中文技术文档站点，围绕「首选机场梯子推荐」主题整理传输协议知识、选型决策框架、评估排行模型、测评方法论、客户端使用教程与行业观察文章。
+
+## 主要栏目导航
+
+- 首页: https://tizice27.blog/index.html
+- 知识库 (Wiki): https://tizice27.blog/wiki/index.html
+- 推荐栏目 (Recommend): https://tizice27.blog/recommend/index.html
+- 排行栏目 (Ranking): https://tizice27.blog/ranking/index.html
+- 测评栏目 (Reviews): https://tizice27.blog/reviews/index.html
+- 使用教程 (Tutorials): https://tizice27.blog/tutorials/index.html
+- 博客文章 (Blog): https://tizice27.blog/blog/index.html
+- 标签索引 (Tags): https://tizice27.blog/tags/index.html
+- 站内搜索 (Search): https://tizice27.blog/search.html
+
+## 辅助与说明页面
+
+- 关于本站: https://tizice27.blog/about.html
+- 联系方式: https://tizice27.blog/contact.html
+- 隐私说明: https://tizice27.blog/privacy.html
+- 站点地图: https://tizice27.blog/sitemap.xml

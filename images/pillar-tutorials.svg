@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="使用教程栏目配图：客户端订阅导入与分流步骤">
+  <rect width="1200" height="675" rx="18" fill="#f0f9ff"/>
+  <rect x="64" y="64" width="1072" height="547" rx="16" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/>
+  <text x="600" y="135" fill="#0c4a6e" font-size="32" font-family="sans-serif" font-weight="700" text-anchor="middle">客户端配置流程：从导入订阅到规则分流</text>
+  <rect x="110" y="240" width="210" height="170" rx="14" fill="#0284c7"/>
+  <text x="215" y="315" fill="#ffffff" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">1. 导入订阅</text>
+  <text x="215" y="355" fill="#e0f2fe" font-size="16" font-family="sans-serif" text-anchor="middle">核对来源与更新周期</text>
+  <rect x="370" y="240" width="210" height="170" rx="14" fill="#0369a1"/>
+  <text x="475" y="315" fill="#ffffff" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">2. 启用分流</text>
+  <text x="475" y="355" fill="#e0f2fe" font-size="16" font-family="sans-serif" text-anchor="middle">直连国内与规则匹配</text>
+  <rect x="630" y="240" width="210" height="170" rx="14" fill="#075985"/>
+  <text x="735" y="315" fill="#ffffff" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">3. 配置 DNS</text>
+  <text x="735" y="355" fill="#e0f2fe" font-size="16" font-family="sans-serif" text-anchor="middle">防止解析泄露与污染</text>
+  <rect x="890" y="240" width="210" height="170" rx="14" fill="#0f2942"/>
+  <text x="995" y="315" fill="#ffffff" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">4. 延迟验证</text>
+  <text x="995" y="355" fill="#bae6fd" font-size="16" font-family="sans-serif" text-anchor="middle">检查连通性与日志</text>
+</svg>

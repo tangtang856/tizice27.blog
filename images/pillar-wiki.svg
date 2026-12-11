@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="知识库栏目配图：协议栈与基础网络术语">
+  <rect width="1200" height="675" rx="18" fill="#eff6ff"/>
+  <rect x="64" y="64" width="1072" height="547" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <rect x="120" y="130" width="960" height="90" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="185" fill="#ffffff" font-size="30" font-family="sans-serif" font-weight="700" text-anchor="middle">应用层分流与客户端规则引擎</text>
+  <rect x="120" y="260" width="460" height="120" rx="12" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="350" y="315" fill="#1e3a8a" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">传输协议层</text>
+  <text x="350" y="350" fill="#1d4ed8" font-size="18" font-family="sans-serif" text-anchor="middle">VLESS / Reality · Trojan · Hysteria2</text>
+  <rect x="620" y="260" width="460" height="120" rx="12" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="850" y="315" fill="#1e3a8a" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">安全与解析层</text>
+  <text x="850" y="350" fill="#1d4ed8" font-size="18" font-family="sans-serif" text-anchor="middle">DoH / DoT · Fake-IP · TLS 指纹</text>
+  <rect x="120" y="420" width="960" height="110" rx="12" fill="#0f2942"/>
+  <text x="600" y="485" fill="#7dd3fc" font-size="26" font-family="sans-serif" font-weight="700" text-anchor="middle">底层链路：BGP 多线 · CN2 GIA · IEPL / IPLC 专线</text>
+</svg>

@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>使用教程 — 80 篇客户端配置、软路由部署与排障指南 - 第 3 页 | tizice27.blog</title>
+  <meta name="description" content="面向 Windows、macOS、iOS、Android 与 OpenWrt 软路由的 80 篇实操教程，覆盖各大客户端分流配置、15 大品牌接入指南与高频连接故障排查。（第 3 页，共 7 页归档）" />
+  <meta name="keywords" content="使用教程,软路由,硬路由/嵌入式,家庭组网,硬件调优,路由器,首选机场梯子推荐,tizice27.blog,第3页" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://tizice27.blog/tutorials/page-3.html" />
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="tizice27.blog" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="使用教程 — 80 篇客户端配置、软路由部署与排障指南 - 第 3 页 | tizice27.blog" />
+  <meta property="og:description" content="面向 Windows、macOS、iOS、Android 与 OpenWrt 软路由的 80 篇实操教程，覆盖各大客户端分流配置、15 大品牌接入指南与高频连接故障排查。（第 3 页，共 7 页归档）" />
+  <meta property="og:url" content="https://tizice27.blog/tutorials/page-3.html" />
+  <meta property="og:image" content="https://tizice27.blog/images/pillar-tutorials.svg" />
+  <meta property="og:image:alt" content="使用教程配图：展示客户端订阅导入与分流规则配置步骤" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="使用教程 — 80 篇客户端配置、软路由部署与排障指南 - 第 3 页 | tizice27.blog" />
+  <meta name="twitter:description" content="面向 Windows、macOS、iOS、Android 与 OpenWrt 软路由的 80 篇实操教程，覆盖各大客户端分流配置、15 大品牌接入指南与高频连接故障排查。（第 3 页，共 7 页归档）" />
+  <meta name="twitter:image" content="https://tizice27.blog/images/pillar-tutorials.svg" />
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizice27.blog/index.html"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://tizice27.blog/tutorials/index.html"},{"@type":"ListItem","position":3,"name":"第 3 页","item":"https://tizice27.blog/tutorials/page-3.html"}]}
+  </script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"使用教程 — 80 篇客户端配置、软路由部署与排障指南 - 第 3 页 | tizice27.blog","description":"面向 Windows、macOS、iOS、Android 与 OpenWrt 软路由的 80 篇实操教程，覆盖各大客户端分流配置、15 大品牌接入指南与高频连接故障排查。（第 3 页，共 7 页归档）","url":"https://tizice27.blog/tutorials/page-3.html","inLanguage":"zh-CN","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"OpenWrt 软路由 PassWall 基础安装、订阅导入与国内外分流配置教程","url":"https://tizice27.blog/tutorials/openwrt-passwall-initial-setup.html"},{"@type":"ListItem","position":2,"name":"OpenWrt PassWall2 进阶配置：配合 sing-box 内核启用分流规则集","url":"https://tizice27.blog/tutorials/openwrt-passwall2-singbox-core.html"},{"@type":"ListItem","position":3,"name":"OpenWrt OpenClash 最佳实践：Fake-IP 模式、DNS 劫持与覆写设置","url":"https://tizice27.blog/tutorials/openwrt-openclash-fakeip-setup.html"},{"@type":"ListItem","position":4,"name":"OpenWrt 23.05+ 官方原生架构 HomeProxy（sing-box）配置完整指南","url":"https://tizice27.blog/tutorials/openwrt-homeproxy-official-guide.html"},{"@type":"ListItem","position":5,"name":"低内存硬路由福音：ShellCrash（原 ShellClash）一键部署与内存优化","url":"https://tizice27.blog/tutorials/openwrt-shellcrash-lightweight.html"},{"@type":"ListItem","position":6,"name":"旁路由（Bypass Gateway）标准接法：DHCP 网关指向与单臂路由避坑","url":"https://tizice27.blog/tutorials/openwrt-side-router-bypass-gateway.html"},{"@type":"ListItem","position":7,"name":"路由器按局域网设备（MAC/IP）控制代理开关：仅让特定设备走代理","url":"https://tizice27.blog/tutorials/openwrt-lan-mac-access-control.html"},{"@type":"ListItem","position":8,"name":"软路由环境下 IPv6 泄露与绕行故障排查：禁用还是正确接管","url":"https://tizice27.blog/tutorials/openwrt-ipv6-leak-and-disable-guide.html"},{"@type":"ListItem","position":9,"name":"OpenWrt 上 SmartDNS 与代理插件共存时的端口转发防死循环配置","url":"https://tizice27.blog/tutorials/openwrt-dnsmasq-smartdns-coexist.html"},{"@type":"ListItem","position":10,"name":"软路由性能调优：开启 AES-NI / ARMv8 加密指令集与 IRQ 多核均衡","url":"https://tizice27.blog/tutorials/openwrt-hardware-aes-cpu-tuning.html"},{"@type":"ListItem","position":11,"name":"华硕梅林固件（Asuswrt-Merlin）科学插件基础配置与注意事项","url":"https://tizice27.blog/tutorials/asus-merlin-fancyss-overview.html"},{"@type":"ListItem","position":12,"name":"路由器端 ChinaDNS-NG 境内外双栈分流配置思路与规则更新","url":"https://tizice27.blog/tutorials/router-chinadns-ng-split-tutorial.html"}]}}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至主要内容</a>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>tizice27.blog · 2027 首选机场梯子推荐百科全书（180 篇文章 + 80 篇教程 · 15 大品牌）</span>
+      <div class="top-strip-links">
+        <a href="../recommend/all-brands-directory.html">15 大品牌大全</a>
+        <a href="../ranking/quarterly-stability-watchlist.html">2027 排行顺位</a>
+        <a href="../all-articles.html">全站目录</a>
+        <a href="../search.html">站内搜索</a>
+        <a href="../contact.html">勘误联系</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="返回 梯子2027 首页">
+        <img src="../images/favicon.svg" alt="" width="34" height="34" aria-hidden="true" />
+        <span>梯子2027<span class="brand-sub">首选机场梯子推荐知识库</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html">知识库</a>
+        <a href="../recommend/index.html">推荐</a>
+        <a href="../ranking/index.html">排行</a>
+        <a href="../vpn-recommend.html">VPN推荐</a>
+        <a href="../reviews/index.html">测评</a>
+        <a href="../tutorials/index.html" aria-current="page">教程</a>
+        <a href="../blog/index.html">博客</a>
+        <a href="../about.html">关于</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-contact" id="header-contact">
+          <button type="button" class="header-contact-btn" id="header-contact-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="header-contact-panel">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            <span>联络我们</span>
+            <svg class="header-contact-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="header-contact-panel" id="header-contact-panel" role="dialog" aria-label="官方联络与合作通道" hidden>
+            <div class="contact-panel-head">
+              <div>
+                <div class="contact-panel-title">官方直连与商务合作</div>
+                <div class="contact-panel-sub">品牌入库核验 · 数据勘误 · 选型咨询 · 广告投放</div>
+              </div>
+              <span class="contact-status-pill">人工响应</span>
+            </div>
+            <p class="contact-panel-desc">欢迎随时联系 tizice27.blog 编辑部，我们提供节点测评合作、价格勘误与专业选型对接服务：</p>
+            <div class="contact-channel-list">
+              <div class="contact-channel-card">
+                <div class="contact-channel-meta">
+                  <span class="contact-channel-badge contact-badge-tlg">Telegram（Tlg 即时通讯）</span>
+                  <strong>@xintangtang</strong>
+                  <span>推荐用于快速商务对接、测评入驻与日常沟通</span>
+                </div>
+                <div class="contact-channel-actions">
+                  <a class="contact-action-btn contact-btn-tlg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-.9-.6-1.7-1.5-1.3L2.8 10.2c-1 .4-.9 1.8.1 2.1l4.4 1.4 1.7 5.2c.2.7 1.1.9 1.6.4l2.5-2.4 4.6 3.4c.7.5 1.8.1 2-.8l2.2-14.9zM9.2 13.7l8.2-5.2c.2-.1.4.2.2.3l-6.7 6.1-.3 2.8-1.4-4z"/></svg>
+                    <span>联系 Tlg</span>
+                  </a>
+                  <button type="button" class="contact-copy-btn" data-copy-text="@xintangtang" aria-label="复制 Telegram 用户名">复制账号</button>
+                </div>
+              </div>
+              <div class="contact-channel-card">
+                <div class="contact-channel-meta">
+                  <span class="contact-channel-badge contact-badge-gmail">Gmail 官方电子邮箱</span>
+                  <strong>xintangtang888@gmail.com</strong>
+                  <span>适用于正式商务函件、套餐勘误与资料送审</span>
+                </div>
+                <div class="contact-channel-actions">
+                  <a class="contact-action-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com?subject=%E3%80%90tizice27.blog%E3%80%91%E5%92%A8%E8%AF%A2%E4%B8%8E%E5%95%86%E5%8A%A1%E5%AF%B9%E6%8E%A5">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                    <span>发送 Gmail</span>
+                  </a>
+                  <button type="button" class="contact-copy-btn" data-copy-text="xintangtang888@gmail.com" aria-label="复制 Gmail 邮箱地址">复制邮箱</button>
+                </div>
+              </div>
+            </div>
+            <div class="contact-panel-footer">
+              <span>官方唯一认可渠道 · 谨防仿冒</span>
+              <a href="../contact.html">查看联络规范 &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="header-search" action="../search.html" method="get" role="search">
+          <label for="header-search-input" class="sr-only">搜索知识库与教程</label>
+          <input id="header-search-input" type="search" name="q" placeholder="搜索品牌、协议、教程..." autocomplete="off" />
+          <button type="submit">搜索</button>
+        </form>
+
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" id="mobile-nav-toggle">菜单</button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-nav-drawer" hidden>
+      <nav aria-label="移动端主导航">
+        <a href="../index.html">首页</a>
+        <a href="../wiki/index.html">知识库</a>
+        <a href="../recommend/index.html">推荐</a>
+        <a href="../ranking/index.html">排行</a>
+        <a href="../vpn-recommend.html">VPN推荐</a>
+        <a href="../reviews/index.html">测评</a>
+        <a href="../tutorials/index.html" aria-current="page">教程</a>
+        <a href="../blog/index.html">博客</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <div class="mobile-contact-box">
+        <div class="mobile-contact-label">官方联络我们（人工响应）</div>
+        <div class="mobile-contact-btns">
+          <a class="contact-action-btn contact-btn-tlg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">Tlg：@xintangtang</a>
+          <a class="contact-action-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com?subject=%E3%80%90tizice27.blog%E3%80%91%E5%92%A8%E8%AF%A2%E4%B8%8E%E5%95%86%E5%8A%A1%E5%AF%B9%E6%8E%A5">Gmail：发送邮件</a>
+        </div>
+      </div>
+      <form class="hero-search-form" action="../search.html" method="get" role="search">
+        <label for="mobile-search-input" class="sr-only">站内搜索</label>
+        <input id="mobile-search-input" type="search" name="q" placeholder="输入品牌或关键词搜索..." />
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </header>
+  <main id="main-content" class="site-main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+      <a href="../index.html">首页</a>
+      <span aria-hidden="true">/</span> <a href="index.html">使用教程</a>
+      <span aria-hidden="true">/</span> <span aria-current="page">第 3 页</span>
+    </nav>
+      <section class="page-banner" aria-labelledby="section-title">
+        <span class="badge">使用教程栏目 · 共 80 篇</span>
+        <h1 id="section-title">使用教程：80 篇客户端配置、软路由部署与排障指南（第 3 页）</h1>
+        <p>即使选对了节点方案，错误的分流或 DNS 设置仍会导致访问缓慢或流量异常消耗。本栏目提供 80 篇可照单执行的分步骤配置与排障手册。</p>
+        <div class="banner-meta">
+          <span>更新机制：随主流客户端版本更新同步校准界面路径与规则语法</span>
+          <span>当前页分类：软路由 · 硬路由/嵌入式 · 家庭组网 · 硬件调优 · 路由器</span>
+          <span>页码：第 3 / 7 页</span>
+        </div>
+        <div class="banner-actions">
+          <a href="client-rule-routing-basics.html" class="btn btn-primary">从第 1 篇开始连续阅读 &rarr;</a>
+          <a href="../all-articles.html" class="btn btn-outline">全站 260 篇总目录</a>
+          <a href="../recommend/all-brands-directory.html" class="btn btn-outline">15 大品牌参数对比</a>
+        </div>
+      </section>
+      <div class="layout-with-sidebar">
+        <div>
+          
+          <div class="grid-2">
+            <article class="card">
+          <a href="../tutorials/openwrt-passwall-initial-setup.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-passwall-initial-setup.svg" alt="OpenWrt 软路由 PassWall 基础安装、订阅导入与国内外分流配置教程 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>软路由</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-passwall-initial-setup.html">OpenWrt 软路由 PassWall 基础安装、订阅导入与国内外分流配置教程</a></h3>
+            <p class="card-excerpt">面向入门级 OpenWrt 固件，示范添加订阅节点、选择规则列表与开启主开关。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 4 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/openwrt-passwall2-singbox-core.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-passwall2-singbox-core.svg" alt="OpenWrt PassWall2 进阶配置：配合 sing-box 内核启用分流规则集 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>软路由</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-passwall2-singbox-core.html">OpenWrt PassWall2 进阶配置：配合 sing-box 内核启用分流规则集</a></h3>
+            <p class="card-excerpt">介绍 PassWall2 基于规则分流的逻辑、域名/IP 规则组绑定与节点故障切换设置。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 5 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/openwrt-openclash-fakeip-setup.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-openclash-fakeip-setup.svg" alt="OpenWrt OpenClash 最佳实践：Fake-IP 模式、DNS 劫持与覆写设置 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>软路由</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-openclash-fakeip-setup.html">OpenWrt OpenClash 最佳实践：Fake-IP 模式、DNS 劫持与覆写设置</a></h3>
+            <p class="card-excerpt">详解 OpenClash 核心版本选择、Fake-IP 配置要点及国内直连 DNS 加速设置。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 6 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/openwrt-homeproxy-official-guide.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-homeproxy-official-guide.svg" alt="OpenWrt 23.05+ 官方原生架构 HomeProxy（sing-box）配置完整指南 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>软路由</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-homeproxy-official-guide.html">OpenWrt 23.05+ 官方原生架构 HomeProxy（sing-box）配置完整指南</a></h3>
+            <p class="card-excerpt">演示在最新版 OpenWrt 上使用原生 LuCI HomeProxy 导入订阅与配置客户端分流。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 4 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/openwrt-shellcrash-lightweight.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-shellcrash-lightweight.svg" alt="低内存硬路由福音：ShellCrash（原 ShellClash）一键部署与内存优化 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>硬路由/嵌入式</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-shellcrash-lightweight.html">低内存硬路由福音：ShellCrash（原 ShellClash）一键部署与内存优化</a></h3>
+            <p class="card-excerpt">适合 128MB/256MB 内存小米/红米/华硕路由器，通过 SSH 安装极简代理服务。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 5 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/openwrt-side-router-bypass-gateway.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-side-router-bypass-gateway.svg" alt="旁路由（Bypass Gateway）标准接法：DHCP 网关指向与单臂路由避坑 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>家庭组网</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-side-router-bypass-gateway.html">旁路由（Bypass Gateway）标准接法：DHCP 网关指向与单臂路由避坑</a></h3>
+            <p class="card-excerpt">解释主路由保持拨号、旁路由只负责科学网关的接法，防止主路由重启导致全网瘫痪。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 6 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/openwrt-lan-mac-access-control.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-lan-mac-access-control.svg" alt="路由器按局域网设备（MAC/IP）控制代理开关：仅让特定设备走代理 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>家庭组网</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-lan-mac-access-control.html">路由器按局域网设备（MAC/IP）控制代理开关：仅让特定设备走代理</a></h3>
+            <p class="card-excerpt">通过访问控制列表让电视盒子与工作电脑走代理，老人手机与智能家居保持直连。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 4 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/openwrt-ipv6-leak-and-disable-guide.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-ipv6-leak-and-disable-guide.svg" alt="软路由环境下 IPv6 泄露与绕行故障排查：禁用还是正确接管 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>家庭组网</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-ipv6-leak-and-disable-guide.html">软路由环境下 IPv6 泄露与绕行故障排查：禁用还是正确接管</a></h3>
+            <p class="card-excerpt">分析内网设备优先走 IPv6 跳过 IPv4 透明代理的问题，给出关闭或接管 IPv6 方案。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 5 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/openwrt-dnsmasq-smartdns-coexist.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-dnsmasq-smartdns-coexist.svg" alt="OpenWrt 上 SmartDNS 与代理插件共存时的端口转发防死循环配置 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>软路由</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-dnsmasq-smartdns-coexist.html">OpenWrt 上 SmartDNS 与代理插件共存时的端口转发防死循环配置</a></h3>
+            <p class="card-excerpt">梳理 Dnsmasq → SmartDNS → 代理内核上游 DNS 的解析链路顺序，杜绝回环阻塞。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 6 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/openwrt-hardware-aes-cpu-tuning.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-openwrt-hardware-aes-cpu-tuning.svg" alt="软路由性能调优：开启 AES-NI / ARMv8 加密指令集与 IRQ 多核均衡 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>硬件调优</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/openwrt-hardware-aes-cpu-tuning.html">软路由性能调优：开启 AES-NI / ARMv8 加密指令集与 IRQ 多核均衡</a></h3>
+            <p class="card-excerpt">指导核对软路由 CPU 加密指令支持及多核网卡中断分配，跑满高带宽专线流量。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 4 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/asus-merlin-fancyss-overview.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-asus-merlin-fancyss-overview.svg" alt="华硕梅林固件（Asuswrt-Merlin）科学插件基础配置与注意事项 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>路由器</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/asus-merlin-fancyss-overview.html">华硕梅林固件（Asuswrt-Merlin）科学插件基础配置与注意事项</a></h3>
+            <p class="card-excerpt">说明华硕原厂改版固件 JFFS 分区开启、虚拟内存挂载与常用节点配置方法。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 5 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+            <article class="card">
+          <a href="../tutorials/router-chinadns-ng-split-tutorial.html" class="card-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/covers/tutorials-router-chinadns-ng-split-tutorial.svg" alt="路由器端 ChinaDNS-NG 境内外双栈分流配置思路与规则更新 操作步骤示意图" width="1200" height="675" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-meta">
+              
+              <span>软路由</span>
+            </div>
+            <h3 class="card-title"><a href="../tutorials/router-chinadns-ng-split-tutorial.html">路由器端 ChinaDNS-NG 境内外双栈分流配置思路与规则更新</a></h3>
+            <p class="card-excerpt">讲解利用国内外双上游解析协同筛选，保证国内 CDN 就近解析同时避免境外污染。</p>
+            <div class="card-footer">
+              <time datetime="2027-12-11">更新于 2027-12-11</time>
+              <span>约 6 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+          </div>
+          <nav class="pagination" aria-label="分页导航">
+          <a href="page-2.html" rel="prev">上一页</a>
+          <a href="index.html">1</a><a href="page-2.html">2</a><span class="is-current" aria-current="page">第 3 页</span><a href="page-4.html">4</a><a href="page-5.html">5</a><a href="page-6.html">6</a><a href="page-7.html">7</a>
+          <a href="page-4.html" rel="next">下一页</a>
+        </nav>
+        </div>
+        <aside class="sidebar" aria-label="页内目录与标签索引">
+        
+        <section class="sidebar-box" aria-labelledby="section-dir-heading">
+          <h2 id="section-dir-heading">百科栏目导航</h2>
+          <ul class="sidebar-list">
+            <li><a href="../wiki/index.html"><span>知识库</span><span class="badge">55 篇</span></a></li>
+            <li><a href="../recommend/index.html"><span>推荐栏目</span><span class="badge">30 篇</span></a></li>
+            <li><a href="../ranking/index.html"><span>排行栏目</span><span class="badge">25 篇</span></a></li>
+            <li><a href="../reviews/index.html"><span>测评栏目</span><span class="badge">40 篇</span></a></li>
+            <li><a href="../tutorials/index.html" aria-current="page"><span>使用教程</span><span class="badge">80 篇</span></a></li>
+            <li><a href="../blog/index.html"><span>博客文章</span><span class="badge">30 篇</span></a></li>
+          </ul>
+        </section>
+        <section class="sidebar-box" aria-labelledby="top-brands-side">
+          <h2 id="top-brands-side">热门品牌直达（#1–#6）</h2>
+          <ul class="sidebar-list">
+            <li><a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#1 微风网络 Breezenet</span><span class="badge badge-success">¥8 /月起</span></a></li>
+            <li><a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#2 暮光网络</span><span class="badge badge-success">¥20 /月起</span></a></li>
+            <li><a href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#3 飞猫云</span><span class="badge badge-success">¥7 /月起（年付折算）</span></a></li>
+            <li><a href="https://a01vipaff.dalaoyunaff.com/#/?code=4hCcAB8H" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#4 大佬云</span><span class="badge badge-success">¥18 /月起</span></a></li>
+            <li><a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#5 无忧</span><span class="badge badge-success">¥19 /月起</span></a></li>
+            <li><a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>#6 灵猫</span><span class="badge badge-success">¥25 /月起</span></a></li>
+          </ul>
+          <p class="mt-1 mb-0 text-sm"><a href="../recommend/all-brands-directory.html">查看全部 15 大品牌 &rarr;</a></p>
+        </section>
+        <section class="sidebar-box" aria-labelledby="popular-tags-heading">
+          <h2 id="popular-tags-heading">主题标签索引</h2>
+          <div class="tag-list">
+            <a href="../tags/client-setup.html" class="tag-pill">#客户端配置 (59)</a>
+            <a href="../tags/primary-recommend.html" class="tag-pill">#首选机场梯子推荐 (55)</a>
+            <a href="../tags/routing-rules.html" class="tag-pill">#分流规则 (36)</a>
+            <a href="../tags/review-report.html" class="tag-pill">#实测报告 (30)</a>
+            <a href="../tags/tutorials.html" class="tag-pill">#使用教程 (29)</a>
+            <a href="../tags/stability.html" class="tag-pill">#稳定性 (27)</a>
+            <a href="../tags/dns-leak.html" class="tag-pill">#DNS泄露 (21)</a>
+            <a href="../tags/troubleshooting.html" class="tag-pill">#故障排查 (19)</a>
+            <a href="../tags/budget-planning.html" class="tag-pill">#预算规划 (19)</a>
+            <a href="../tags/routing.html" class="tag-pill">#线路架构 (18)</a>
+            <a href="../tags/iepl-line.html" class="tag-pill">#IEPL专线 (18)</a>
+            <a href="../tags/vless.html" class="tag-pill">#VLESS (18)</a>
+            <a href="../tags/protocol.html" class="tag-pill">#传输协议 (17)</a>
+            <a href="../tags/openwrt-router.html" class="tag-pill">#软路由 (17)</a>
+          </div>
+          <p class="mt-1 mb-0 text-sm"><a href="../tags/index.html">查看全部标签归档 &rarr;</a></p>
+        </section>
+        <section class="sidebar-box" aria-labelledby="editorial-note-heading">
+          <h2 id="editorial-note-heading">核验与勘误机制</h2>
+          <p class="mb-0 text-sm text-muted">全站所有条目与价格均注明最近核验时间，若发现套餐波动或参数偏差，可通过<a href="../contact.html">联系页面</a>反馈修订。</p>
+        </section>
+      </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>tizice27.blog · 知识库与百科全书</h2>
+          <p>本站围绕「首选机场梯子推荐」主题持续整理 15 大合作入库品牌（#1–#15）、180 篇技术百科/选型/排行/测评/专栏文章与 80 篇客户端及软路由实操教程。</p>
+          <p>所有涉及时效性的数据均标注核验周期与来源说明，便于读者交叉核对与持续追踪。</p>
+        </div>
+        <div>
+          <h3>核心栏目</h3>
+          <ul class="footer-links">
+            <li><a href="../wiki/index.html">知识库 (55)</a></li>
+            <li><a href="../recommend/index.html">推荐栏目 (30)</a></li>
+            <li><a href="../ranking/index.html">排行栏目 (25)</a></li>
+            <li><a href="../reviews/index.html">测评栏目 (40)</a></li>
+            <li><a href="../tutorials/index.html">使用教程 (80)</a></li>
+            <li><a href="../blog/index.html">博客文章 (30)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>检索与归档</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">网站首页</a></li>
+            <li><a href="../recommend/all-brands-directory.html">15 大品牌大全</a></li>
+            <li><a href="../all-articles.html">全站 260 篇目录</a></li>
+            <li><a href="../tags/index.html">全站标签</a></li>
+            <li><a href="../search.html">站内搜索</a></li>
+            <li><a href="../sitemap.xml">XML 站点地图</a></li>
+            <li><a href="../robots.txt">Robots 规则</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>站点说明</h3>
+          <ul class="footer-links">
+            <li><a href="../about.html">关于本站</a></li>
+            <li><a href="../contact.html">联系我们</a></li>
+            <li><a href="../privacy.html">隐私说明</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2027 tizice27.blog · tizice27 编审组</span>
+        <span>Swiss-Editorial 纯静态知识库框架 · 共收录 180 篇文章 + 80 篇教程</span>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="../js/main.js"></script>
+</body>
+</html>

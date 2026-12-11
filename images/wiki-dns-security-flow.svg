@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="DNS 解析路径与防泄露分流机制图">
+  <rect width="1200" height="675" rx="18" fill="#eef2ff"/>
+  <rect x="60" y="60" width="1080" height="555" rx="16" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+  <text x="600" y="125" fill="#1e1b4b" font-size="30" font-family="sans-serif" font-weight="700" text-anchor="middle">客户端 DNS 分流与防泄露解析路径</text>
+  <rect x="110" y="275" width="240" height="120" rx="12" fill="#312e81"/>
+  <text x="230" y="343" fill="#ffffff" font-size="22" font-family="sans-serif" font-weight="700" text-anchor="middle">本地浏览器 / 应用</text>
+  <rect x="470" y="185" width="280" height="120" rx="12" fill="#059669"/>
+  <text x="610" y="238" fill="#ffffff" font-size="21" font-family="sans-serif" font-weight="700" text-anchor="middle">境内域名 (GEOSITE:CN)</text>
+  <text x="610" y="272" fill="#d1fae5" font-size="16" font-family="sans-serif" text-anchor="middle">国内 DoH / 运营商 DNS 直连</text>
+  <rect x="470" y="365" width="280" height="120" rx="12" fill="#2563eb"/>
+  <text x="610" y="418" fill="#ffffff" font-size="21" font-family="sans-serif" font-weight="700" text-anchor="middle">境外域名 (代理规则)</text>
+  <text x="610" y="452" fill="#dbeafe" font-size="16" font-family="sans-serif" text-anchor="middle">Fake-IP 或远端加密隧道解析</text>
+  <rect x="850" y="185" width="230" height="120" rx="12" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="965" y="252" fill="#065f46" font-size="20" font-family="sans-serif" font-weight="700" text-anchor="middle">直连最低延迟 IP</text>
+  <rect x="850" y="365" width="230" height="120" rx="12" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="965" y="432" fill="#1e3a8a" font-size="20" font-family="sans-serif" font-weight="700" text-anchor="middle">由落地节点安全解析</text>
+  <path d="M350 320 L470 245 M350 350 L470 425 M750 245 L850 245 M750 425 L850 425" stroke="#6366f1" stroke-width="3" fill="none"/>
+</svg>

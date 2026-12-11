@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="首选机场梯子推荐知识库新版框架架构图">
+  <defs>
+    <linearGradient id="bg-teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a3633"/>
+      <stop offset="100%" stop-color="#0f514c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="20" fill="url(#bg-teal)"/>
+  <g opacity="0.14" stroke="#99f6e4" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135"/><line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/><line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/><line x1="600" y1="0" x2="600" y2="675"/><line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+  <rect x="80" y="85" width="1040" height="505" rx="18" fill="#072725" fill-opacity="0.72" stroke="#2dd4bf" stroke-opacity="0.4"/>
+  <rect x="130" y="140" width="290" height="120" rx="12" fill="#115e59" stroke="#5eead4"/>
+  <text x="275" y="190" fill="#f0fdfa" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">180 篇深度文章</text>
+  <text x="275" y="226" fill="#99f6e4" font-size="16" font-family="sans-serif" text-anchor="middle">百科 · 推荐 · 排行 · 测评 · 博客</text>
+  <rect x="455" y="140" width="290" height="120" rx="12" fill="#115e59" stroke="#fbbf24"/>
+  <text x="600" y="190" fill="#fef3c7" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">15 大实录品牌</text>
+  <text x="600" y="226" fill="#fde68a" font-size="16" font-family="sans-serif" text-anchor="middle">#1 微风网络 至 #15 全球云</text>
+  <rect x="780" y="140" width="290" height="120" rx="12" fill="#115e59" stroke="#34d399"/>
+  <text x="925" y="190" fill="#ecfdf5" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">80 篇实操教程</text>
+  <text x="925" y="226" fill="#a7f3d0" font-size="16" font-family="sans-serif" text-anchor="middle">客户端 · 软路由 · 排障手册</text>
+  <rect x="220" y="340" width="760" height="175" rx="16" fill="#0d4440" stroke="#5eead4" stroke-width="2"/>
+  <text x="600" y="410" fill="#ffffff" font-size="34" font-family="sans-serif" font-weight="800" text-anchor="middle">tizice27.blog · 知识百科全书</text>
+  <text x="600" y="460" fill="#ccfbf1" font-size="20" font-family="sans-serif" text-anchor="middle">首选机场梯子推荐 · 零构建器纯静态相对路径架构</text>
+</svg>

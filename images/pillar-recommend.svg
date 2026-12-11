@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="推荐栏目配图：首选机场梯子推荐场景决策矩阵">
+  <rect width="1200" height="675" rx="18" fill="#ecfdf5"/>
+  <rect x="64" y="64" width="1072" height="547" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+  <text x="600" y="135" fill="#065f46" font-size="32" font-family="sans-serif" font-weight="700" text-anchor="middle">首选机场梯子推荐 · 场景选型矩阵</text>
+  <rect x="110" y="190" width="300" height="330" rx="14" fill="#d1fae5" stroke="#10b981"/>
+  <text x="260" y="250" fill="#064e3b" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">入门轻量场景</text>
+  <text x="260" y="310" fill="#047857" font-size="18" font-family="sans-serif" text-anchor="middle">低预算 · 网页检索</text>
+  <text x="260" y="355" fill="#047857" font-size="18" font-family="sans-serif" text-anchor="middle">按量或月付小包</text>
+  <rect x="450" y="190" width="300" height="330" rx="14" fill="#065f46"/>
+  <text x="600" y="250" fill="#ffffff" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">主力办公开发</text>
+  <text x="600" y="310" fill="#a7f3d0" font-size="18" font-family="sans-serif" text-anchor="middle">高可用 · 低抖动</text>
+  <text x="600" y="355" fill="#a7f3d0" font-size="18" font-family="sans-serif" text-anchor="middle">多线冗余与稳定 DNS</text>
+  <rect x="790" y="190" width="300" height="330" rx="14" fill="#d1fae5" stroke="#10b981"/>
+  <text x="940" y="250" fill="#064e3b" font-size="24" font-family="sans-serif" font-weight="700" text-anchor="middle">流媒体与多端</text>
+  <text x="940" y="310" fill="#047857" font-size="18" font-family="sans-serif" text-anchor="middle">大流量 · 原生落地</text>
+  <text x="940" y="355" fill="#047857" font-size="18" font-family="sans-serif" text-anchor="middle">多设备并发支持</text>
+</svg>
